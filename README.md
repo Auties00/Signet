@@ -32,8 +32,17 @@ A signer computes the Edwards form of its key once, so keeping it makes the next
 
 ## Install
 
-Signet needs Java 26 and is a single module, `com.github.auties00.signet`. No version is released yet: run
-`mvn install` in a checkout, and depend on `com.github.auties00:signet:0.1.0-SNAPSHOT`.
+Signet needs Java 26 and is a single module, `com.github.auties00.signet`, with no dependencies. It is on Maven Central:
+
+```xml
+<dependency>
+    <groupId>com.github.auties00</groupId>
+    <artifactId>signet</artifactId>
+    <version>0.1.0</version>
+</dependency>
+```
+
+Gradle: `implementation("com.github.auties00:signet:0.1.0")`.
 
 Passing `Signet.provider()` to `getInstance` needs no registration. `Security.addProvider(Signet.provider())` makes the
 names available without it.

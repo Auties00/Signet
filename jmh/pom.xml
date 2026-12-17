@@ -14,7 +14,7 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>com.github.auties00</groupId>
     <artifactId>signet-jmh</artifactId>
-    <version>0.1.0-SNAPSHOT</version>
+    <version>0.1.0</version>
     <name>Signet benchmarks</name>
     <description>JMH benchmarks of Signet, next to the JDK's X25519 and Ed25519; build-only</description>
 
@@ -22,7 +22,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <java.version>26</java.version>
         <!-- The library version under test; the library's revision -->
-        <signet.version>0.1.0-SNAPSHOT</signet.version>
+        <signet.version>0.1.0</signet.version>
         <jmh.version>1.37</jmh.version>
         <maven.compiler.plugin.version>3.15.0</maven.compiler.plugin.version>
         <maven.shade.plugin.version>3.6.0</maven.shade.plugin.version>
